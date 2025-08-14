@@ -14,7 +14,8 @@
     "prettier:fix": "prettier . --write",
     "ts-check": "tsc --noEmit true --project ./tsconfig.json",
     "pre-commit": "lint-staged",
-    "postinstall": "husky install"
+    "postinstall": "husky install",
+    "prepare": "husky install"
   },
   "dependencies": {
     "@commitlint/cli": "^19.8.1",
@@ -42,7 +43,6 @@
     "expo-symbols": "~0.4.5",
     "expo-system-ui": "~5.0.10",
     "expo-web-browser": "~14.2.0",
-    "husky": "^9.1.7",
     "lint-staged": "^16.1.5",
     "nativewind": "^4.1.23",
     "prettier": "^3.6.2",
@@ -67,10 +67,11 @@
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^5.2.0",
+    "husky": "^8.0.0",
     "typescript": "~5.8.3"
   },
   "private": true,
-    "env": {
+  "env": {
     "browser": true,
     "es2022": true,
     "node": true
@@ -88,9 +89,22 @@
       "jsx": true
     }
   },
-  "plugins": ["react", "react-hooks"],
+  "plugins": [
+    "react",
+    "react-hooks"
+  ],
   "rules": {
-    "react/jsx-filename-extension": [1, { "extensions": [".js", ".jsx", ".ts", ".tsx"] }],
+    "react/jsx-filename-extension": [
+      1,
+      {
+        "extensions": [
+          ".js",
+          ".jsx",
+          ".ts",
+          ".tsx"
+        ]
+      }
+    ],
     "react/react-in-jsx-scope": "off"
   }
 }
